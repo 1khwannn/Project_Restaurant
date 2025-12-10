@@ -43,7 +43,7 @@
               "success"
             );
             setTimeout(() => {
-              window.location.href = "/Beranda/beranda_tentang_resto.html";
+              window.location.href = "/PROJECT-RESTAURANT/Beranda/beranda_tentang_resto.html";
             }, 2000);
           } else {
             showAlert("❌ Nama Pengguna atau Kata Sandi salah!", "error");

@@ -32,7 +32,7 @@
           showAlert("✅ Pendaftaran berhasil! Silakan login.", "success");
 
           setTimeout(() => {
-            window.location.href = "/Log in/Tampilan_login.html";
+            window.location.href = "/PROJECT-RESTAURANT/Log in/Tampilan_login.html";
           }, 2000);
         });
 
